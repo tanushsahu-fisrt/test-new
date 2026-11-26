@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Bytecode
+*.pyc
+__pycache__/
+
+# Flask Instance Folder
+# Holds local configuration and secrets (e.g., config.py, SQLite DB)
+instance/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/   
